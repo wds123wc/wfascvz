@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: game.celvixo.ir
-  port: 2087
+  server: tr.subscriptionservice.ir
+  port: 2089
   udp: true
-  type: vless
-  uuid: be0cf7bc-496f-4032-fc2a-112c8c94ce8b
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
