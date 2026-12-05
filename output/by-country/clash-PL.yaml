@@ -5,27 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: waw.projectcube.tech
+  server: 177.3.252.240
   port: 8443
   udp: true
   type: vless
-  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+  uuid: 0067e012-5c5b-44e1-83b2-e718483837ce
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
-    short-id: 4a5f04a5ea205fc3
-  servername: waw.projectcube.tech
+    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
+    short-id: a1ab5a56bccba12e
+  servername: hub.zadonat.net
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  type: vless
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
