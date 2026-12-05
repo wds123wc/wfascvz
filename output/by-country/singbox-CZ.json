@@ -6,22 +6,25 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "185.137.233.194",
-      "server_port": 443,
-      "uuid": "cc5e2e3e-758e-4985-b5bd-90d674ea6539",
-      "flow": "xtls-rprx-vision",
+      "server": "187.52.45.179",
+      "server_port": 34812,
+      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
       "tls": {
         "enabled": true,
-        "server_name": "vpn.line.sdcsduhsdhfgsdf.ru",
+        "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc",
-          "short_id": "8131bdec386de92c"
+          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+          "short_id": "8643513c64b7f35e"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7acacc2cc9d3"
       }
     },
     {

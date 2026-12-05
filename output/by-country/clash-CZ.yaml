@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 185.137.233.194
-  port: 443
+  server: 187.52.45.179
+  port: 34812
   udp: true
   type: vless
-  uuid: cc5e2e3e-758e-4985-b5bd-90d674ea6539
-  flow: xtls-rprx-vision
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
-    public-key: tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc
-    short-id: 8131bdec386de92c
-  servername: vpn.line.sdcsduhsdhfgsdf.ru
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  servername: cz2.jetstoreapp.ru
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
 proxy-groups:
 - name: PROXIES
   type: select
