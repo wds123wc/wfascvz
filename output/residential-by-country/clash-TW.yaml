@@ -21,7 +21,7 @@ proxies:
   tls: true
   servername: tw1.bbusxxxh.top
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /images
