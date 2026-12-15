@@ -9,34 +9,23 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
+  server: 8.213.215.69
+  port: 53612
+  udp: true
+  type: vmess
+  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 rules:
 - MATCH,PROXIES
