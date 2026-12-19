@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: ''
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
-  server: 87.82.206.17
+  server: 87.82.206.8
   port: 1270
   udp: true
   type: vmess
@@ -29,7 +29,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
-  server: 87.82.206.8
+  server: 87.82.206.17
   port: 1270
   udp: true
   type: vmess
@@ -50,14 +50,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
-  server: 104.165.205.42
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,7 +59,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,6 +68,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  - 🇱🇻 拉脱维亚 (Latvia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
