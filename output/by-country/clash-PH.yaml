@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇭 菲律宾 (Philippines) 02 - xiaohe
-  server: 217.119.143.18
+  server: 217.119.143.9
   port: 52014
   udp: true
   type: vless
@@ -47,7 +47,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇭 菲律宾 (Philippines) 05 - xiaohe
-  server: 217.119.143.9
+  server: 217.119.143.18
   port: 52014
   udp: true
   type: vless
