@@ -18,7 +18,7 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇨🇱 智利 (Chile) 02 - xiaohe
-  server: 207.210.103.9
+  server: 207.210.103.18
   port: 19999
   udp: true
   type: ss
