@@ -40,6 +40,21 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
+  server: 104.18.2.92
+  port: 443
+  udp: true
+  type: vless
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  tls: true
+  servername: abibas.nl.eu.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +64,7 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -58,5 +74,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 02 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
+  - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
 rules:
 - MATCH,PROXIES
